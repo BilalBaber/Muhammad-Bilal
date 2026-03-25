@@ -1,5 +1,5 @@
 # 💫 About Me:
-🧠 Learning Code + Marketing<br>⚡ 16 y/o with BIG goals<br>💻 Web Dev | Social Media Manager<br>👨‍💻 Software technology student<br>🤝Let's Build Something Great
+🧠 Learning Code + Marketing<br>⚡ 16 y/o with BIG goals<br>💻 Web Dev | Social Media Manager<br>👨‍💻Software technology student<br>🤝Let's Build Something Great
 
 
 ## 🌐 Socials:
